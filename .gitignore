@@ -1,0 +1,28 @@
+# Qt / C++ build files
+build/
+debug/
+release/
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+*.exe
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.log
+
+# Qt Creator files
+*.user
+*.pro.user
+
+# Visual Studio
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
